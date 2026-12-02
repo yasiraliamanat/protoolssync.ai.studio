@@ -1,0 +1,8 @@
+{
+  "name": "ProToolsSync",
+  "description": "All Tools, One Place - Sync Your Work. Fast online suite of 38 SEO, text, image, PDF, design, and developer utilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
